@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026 机场怎么选？计费、倍率、线路和跑路风险，一篇讲清楚</title>
+<meta name="description" content="翻墙机场选购手册：机场和 VPN App 有什么不同，按流量还是按时长计费，倍率怎么算，直连、中转、专线和住宅 IP 是什么，怎么避开跑路的机场，试用时该测什么，客户端怎么选。">
+<meta name="keywords" content="机场推荐,翻墙机场,机场怎么选,稳定机场,便宜机场,机场跑路,Clash机场,机场倍率,IPLC机场">
+<link rel="canonical" href="https://52fanqiang.github.io/jichang-guide/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://52fanqiang.github.io/jichang-guide/">
+<meta property="og:title" content="2026 机场怎么选？计费、倍率、线路和跑路风险，一篇讲清楚">
+<meta property="og:description" content="按流量还是按时长、倍率怎么算、直连中转专线和住宅 IP、怎么避开跑路、试用测什么、客户端怎么选。">
+<meta property="og:locale" content="zh_CN">
+<meta name="robots" content="index,follow">
+<style>
+:root{--bg:#f6f7f4;--card:#fff;--ink:#20251c;--muted:#60685a;--line:#dde3d6;--accent:#3f6212;--accent-soft:#eef4e4;--ok:#2f7d4f;--bad:#c92a2a}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.8;font-size:16px}
+.wrap{max-width:820px;margin:0 auto;padding:0 18px}
+header{padding:48px 0 30px;border-bottom:3px solid var(--accent)}
+header h1{margin:0 0 12px;font-size:28px;line-height:1.4;letter-spacing:.5px}
+header p{margin:0;color:var(--muted);font-size:15px}
+.status{display:inline-block;margin-top:16px;background:var(--accent-soft);color:var(--accent);border:1px solid #cfe0b8;border-radius:999px;padding:4px 14px;font-size:13px;font-weight:600}
+.meta{margin-top:10px;font-size:13px;color:var(--muted)}
+a{color:var(--accent)}
+h2{font-size:21px;margin:44px 0 14px;line-height:1.4}
+h2::before{content:"";display:inline-block;width:10px;height:10px;background:var(--accent);border-radius:2px;margin-right:10px;vertical-align:middle}
+.toc{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 20px;margin:26px 0;font-size:15px}
+.toc ol{margin:6px 0 0;padding-left:20px}
+.toc li{margin:3px 0}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px;background:var(--card);display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top;min-width:120px}
+th{background:#eef3e6}
+tr.hl td{background:var(--accent-soft);font-weight:600}
+.live{background:var(--card);border-left:4px solid var(--accent);border-radius:0 10px 10px 0;padding:12px 18px;margin:12px 0}
+.live b{color:var(--accent)}
+ol.steps{counter-reset:s;list-style:none;padding-left:0}
+ol.steps li{counter-increment:s;position:relative;padding-left:42px;margin:14px 0}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:2px;width:28px;height:28px;border-radius:50%;background:var(--accent);color:#fff;text-align:center;line-height:28px;font-weight:700;font-size:14px}
+.check{list-style:none;padding-left:0}
+.check li{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 14px 10px 40px;margin:8px 0;position:relative}
+.check li::before{content:"☐";position:absolute;left:14px;top:10px;color:var(--accent);font-size:18px;line-height:1.5}
+.dont li{margin:8px 0}
+.dont li strong{color:var(--bad)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 20px;margin:16px 0}
+.note{color:var(--muted);font-size:14px}
+details{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 16px;margin:10px 0}
+summary{font-weight:600;cursor:pointer;padding:6px 0}
+details p{margin:4px 0 10px;color:var(--muted)}
+.promo{background:var(--card);border:2px solid var(--accent);border-radius:12px;padding:16px 20px;margin:26px 0 0}
+.promo .tag{display:inline-block;font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:0 6px;margin-right:8px;vertical-align:2px}
+.promo p{margin:8px 0}
+.promo .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;border-radius:999px;padding:7px 18px;margin:4px 0}
+.promo .note{margin:6px 0 0}
+footer{margin-top:48px;padding:24px 0 48px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+</style>
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "Article",
+"headline": "2026 机场怎么选？计费、倍率、线路和跑路风险，一篇讲清楚",
+"inLanguage": "zh-CN",
+"datePublished": "2026-12-08",
+"dateModified": "2026-12-08",
+"author": {
+"@type": "Person",
+"name": "科学上网手册合集"
+},
+"description": "翻墙机场选购手册：机场和 VPN App 有什么不同，按流量还是按时长计费，倍率怎么算，直连、中转、专线和住宅 IP 是什么，怎么避开跑路的机场，试用时该测什么，客户端怎么选。"
+}
+</script>
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "FAQPage",
+"mainEntity": [
+{
+"@type": "Question",
+"name": "机场和 VPN 有什么区别？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "机场提供的是订阅链接，要导入 Clash、Shadowrocket、v2rayN、sing-box 这类客户端使用，价格通常更低、节点更多，但要自己动手设置；一键 VPN 装好 App 点一下就能用，省心但选择少。"
+}
+},
+{
+"@type": "Question",
+"name": "机场的倍率是什么意思？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "节点名字里的 1.5x、2x 是流量倍率，在这个节点上用 1G，套餐扣 1.5G 或 2G。没写倍数的一般是 1 倍。比价格时要按常用节点的倍率算实际能用多少流量。"
+}
+},
+{
+"@type": "Question",
+"name": "IPLC、IEPL 专线机场真的更好吗？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "真专线走运营商的国际专用线路，不经过公网出口，晚高峰和敏感期通常更稳，但成本高。「专线」这个词谁都能写，价格低得不合理的所谓专线机场要多留个心眼，以试用时晚高峰的实际表现为准。"
+}
+},
+{
+"@type": "Question",
+"name": "怎么判断一个机场会不会跑路？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "没法百分之百判断，但这几样是危险信号：主推永久套餐或超低价年付、官网域名频繁更换、客服多日不回、节点大面积长期不通。最稳的做法是只买月付，并且永远留一个备用。"
+}
+},
+{
+"@type": "Question",
+"name": "机场买了能退款吗？",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "大多数机场把套餐当虚拟商品，购买后不退款。所以一定先用试用流量在晚高峰测过、确认你要用的网站都能打开，再付款，而且先买一个月。"
+}
+}
+]
+}
+</script>
+</head>
+<body>
+
+<header>
+<div class="wrap">
+<h1>2026 机场怎么选？<br>计费、倍率、线路和跑路风险，一篇讲清楚</h1>
+<p>用机场好几年，换过的机场两只手数不过来，也被跑路坑过。这份手册不列一长串排行榜，只讲挑机场时真正要看的几样东西：怎么计费、倍率怎么算、线路是什么、怎么看出一个机场要跑路。看懂这些，网上那些「机场推荐」你自己就能判断。</p>
+<div class="meta">最后核实：2026 年 12 月 8 日 · 长期更新 · <a href="https://github.com/52fanqiang/jichang-guide">GitHub 版</a></div>
+</div>
+</header>
+
+<main class="wrap">
+
+<aside class="promo">
+<p><span class="tag">推广</span><strong>我在用的机场：甲壳虫</strong></p>
+<p>用邀请码 <strong>F8MVASK3</strong> 注册打 8 折，注册就送 1GB 试用流量，先试再买；官网写明用了后量子加密，有针对联通、三网优化的线路和美国住宅 IP 节点；只卖月付，10 元起，支付宝、微信都能付，Clash、Shadowrocket、v2rayN、sing-box 直接导入订阅。</p>
+<a class="btn" href="https://jkcvpn.com/app/register?code=F8MVASK3" rel="sponsored nofollow">用邀请码注册领试用</a>
+<p class="note">缺点也写在这：目前只有香港、美国、日本、新加坡、德国五个地区；虚拟商品买了不退款；试用只有 1GB，够测不够用。为什么选它，见下文<a href="#mine">我在用的机场</a>。</p>
+</aside>
+
+<nav class="toc">
+<strong>目录</strong>
+<ol>
+<li><a href="#verdict">先说结论</a></li>
+<li><a href="#what">机场是什么，和一键 VPN App 有什么不同</a></li>
+<li><a href="#billing">怎么计费：流量、时长、倍率</a></li>
+<li><a href="#lines">线路是什么：直连、中转、专线、住宅 IP</a></li>
+<li><a href="#paolu">怎么避开跑路的机场</a></li>
+<li><a href="#test">试用时测什么</a></li>
+<li><a href="#client">客户端怎么选</a></li>
+<li><a href="#mine">我在用的机场</a></li>
+<li><a href="#faq">常见问题 FAQ</a></li>
+</ol>
+</nav>
+
+<section id="verdict">
+<h2>先说结论</h2>
+<ul>
+<li><strong>只买月付，别碰年付和「永久」套餐</strong>，这是躲开跑路最有效的一条。</li>
+<li><strong>看懂倍率再比价格</strong>：标价便宜的套餐，常用节点全是 2 倍，实际能用的流量就只剩一半。</li>
+<li><strong>「专线」两个字别全信</strong>，真专线成本高，价格低得离谱的「IPLC 机场」要多留个心眼。</li>
+<li><strong>试用期就在晚上八点到十一点测</strong>，白天测速再快也说明不了什么。</li>
+</ul>
+</section>
+
+<section id="what">
+<h2>机场是什么，和一键 VPN App 有什么不同</h2>
+<p>「机场」是圈子里的叫法，指提供翻墙节点的服务商。你付钱买的是一条<strong>订阅链接</strong>，把它导入 Clash、Shadowrocket（小火箭）、v2rayN、sing-box 这类客户端，客户端就会列出一堆节点给你选。</p>
+<p>和装一个 App 点一下就连的一键 VPN 比，机场的特点是：</p>
+<ul>
+<li><strong>价格低、节点多</strong>：同样的钱，机场一般能给更多流量、更多地区；</li>
+<li><strong>要自己动手</strong>：装客户端、导订阅、选节点、设规则，第一次要花点时间；</li>
+<li><strong>可以按需求挑节点</strong>：看视频用一个、上 AI 用一个、打游戏用一个，规则分流可以自己定；</li>
+<li><strong>机场多、良莠不齐</strong>：门槛低，跑路的也多，这也是这份手册要花篇幅讲的。</li>
+</ul>
+<p>所以：愿意花半小时学一下客户端的，机场性价比更高；只想点一下就用的，一键 App 更省心。</p>
+</section>
+
+<section id="billing">
+<h2>怎么计费：流量、时长、倍率</h2>
+<p>机场的套餐大致分两种：</p>
+<table>
+<thead><tr><th>计费方式</th><th>怎么算</th><th>适合谁</th></tr></thead>
+<tbody>
+<tr><td>按流量</td><td>每月给一定的流量，比如 100GB，用完就停，到了重置日再给</td><td>大多数人，用多少买多少</td></tr>
+<tr><td>按时长</td><td>买一个月就不限流量，用多少都行</td><td>流量特别大的，比如天天下载、看 4K</td></tr>
+</tbody>
+</table>
+<p>按流量的，要看清三件事：</p>
+<ul>
+<li><strong>倍率</strong>：节点名字里写着「1.5x」「2x」的，用 1G 扣 1.5G 或 2G。50G 的套餐，全用 2 倍节点只能用 25G。没标倍数的一般是 1 倍；</li>
+<li><strong>重置日</strong>：是每月 1 号重置，还是从购买那天起算；没用完的流量留不留到下个月，多数是不留；</li>
+<li><strong>设备数</strong>：一个订阅能同时在几台设备上用，手机、电脑、平板加起来够不够。</li>
+</ul>
+<p>比价格的时候，把倍率算进去：「每 100G 多少钱」比「一个月多少钱」更有参考价值，而且要按你常用的那几个节点的倍率算。</p>
+</section>
+
+<section id="lines">
+<h2>线路是什么：直连、中转、专线、住宅 IP</h2>
+<p>机场的介绍页里经常出现这些词，大意是：</p>
+<table>
+<thead><tr><th>名称</th><th>大概是什么</th><th>特点</th></tr></thead>
+<tbody>
+<tr><td>直连</td><td>你的网络直接连到境外的服务器</td><td>便宜；晚高峰和敏感期最容易慢、最容易断</td></tr>
+<tr><td>中转</td><td>先连到国内或香港的中转服务器，再出去</td><td>绕开拥堵的国际出口，晚高峰往往更稳；多一跳，成本更高</td></tr>
+<tr><td>专线（IPLC、IEPL）</td><td>走运营商的国际专用线路，不走公网出口</td><td>理论上最稳、不经过公网的拥堵；成本高，所以真专线不会太便宜</td></tr>
+<tr><td>住宅 IP</td><td>节点出口 IP 登记为家庭宽带，而不是机房</td><td>有些网站和 AI 工具对机房 IP 比较挑剔，住宅 IP 不容易被拦；一般带倍率</td></tr>
+<tr><td>运营商优化</td><td>标着「联通」「三网」的线路</td><td>针对某家运营商的网络优化过，选和自己宽带、手机卡对应的</td></tr>
+</tbody>
+</table>
+<p>两点提醒：一是<strong>宣传和实际可能不一样</strong>，「专线」这个词谁都能写，价格低得不合理的「IPLC」多半不是真的；二是<strong>别迷信节点数</strong>，几百个节点里能稳定用的可能就几个，几十个好节点比几百个凑数的有用。</p>
+</section>
+
+<section id="paolu">
+<h2>怎么避开跑路的机场</h2>
+<p>机场跑路是这个行业的常态。2026 年 6、7 月就有奈云、隐云、CAC、Koodog 几家接连跑路，买了年付的人钱直接打了水漂。几个我自己守的规矩：</p>
+<ol class="steps">
+<li><strong>只买月付</strong>。机场再好，也只给它一个月的钱，跑了损失也就一个月；</li>
+<li><strong>警惕「永久套餐」「超低价年付」「限时三折」</strong>。机场在跑路前集中收一波钱，是最常见的套路；</li>
+<li><strong>看运营了多久、有没有正经的用户中心</strong>：能看节点状态、流量明细、开工单的，比只有一个 Telegram 群的靠谱；</li>
+<li><strong>官网域名频繁换、客服好几天不回、节点大面积长期不通</strong>，这几样同时出现，就该准备换了；</li>
+<li><strong>永远留一个备用</strong>：两家不同的机场，或者一家机场加一个一键 App，主力出问题时不至于断网。</li>
+</ol>
+</section>
+
+<section id="test">
+<h2>试用时测什么</h2>
+<p>大多数机场注册送试用流量，别浪费在测速网站上。我会这样测：</p>
+<ul class="check">
+<li><strong>晚上八点到十一点</strong>打开 YouTube 看一段 1080P 或 4K，看会不会转圈；</li>
+<li><strong>打开你真正要用的网站</strong>：ChatGPT、Claude、Netflix、Telegram，哪个是你的刚需就测哪个，有的打不开换住宅 IP 节点再试；</li>
+<li><strong>主节点和备用连接方式都试一下</strong>：有的宽带、公司或学校的网络对某种连接方式有限制，换一种可能就通了；</li>
+<li><strong>手机和电脑都导入一次订阅</strong>，确认你用的客户端都能正常导入；</li>
+<li><strong>看用户中心里的流量扣得对不对</strong>，倍率是不是和节点名字写的一样。</li>
+</ul>
+</section>
+
+<section id="client">
+<h2>客户端怎么选</h2>
+<p>机场只给订阅，客户端要自己装。常见的几个：</p>
+<table>
+<thead><tr><th>平台</th><th>常用客户端</th><th>备注</th></tr></thead>
+<tbody>
+<tr><td>Windows</td><td>Clash Verge Rev、v2rayN、FlClash</td><td>新手从 Clash Verge Rev 开始</td></tr>
+<tr><td>Mac</td><td>Clash Verge Rev、FlClash</td><td>提示「已损坏」或「无法验证开发者」，在系统设置的隐私与安全性里放行</td></tr>
+<tr><td>iPhone</td><td>Shadowrocket（小火箭）</td><td>国区 App Store 搜不到，要用外区 Apple ID 购买</td></tr>
+<tr><td>安卓</td><td>Clash Meta for Android、FlClash、Hiddify</td><td>从 GitHub 上项目的官方发布页下载，别用来路不明的安装包</td></tr>
+</tbody>
+</table>
+<p>客户端本身大多是开源的，和机场是两回事：同一条订阅可以导进不同的客户端，换客户端不用换机场。</p>
+</section>
+
+<section id="mine">
+<h2>我在用的机场</h2>
+<div class="box">
+<p>我现在主力用的是<a href="https://jkcvpn.com/app/register?code=F8MVASK3" rel="sponsored nofollow">甲壳虫</a>，邀请码 <strong>F8MVASK3</strong>，注册打 8 折。按上面那套标准说说它：</p>
+<p><strong>计费</strong>：按流量、只卖月付，从 10 元 50G 到 140 元 1000G 一共六档，迷你和轻量套餐 3 台设备，标准及以上 5 台。从购买日起每月重置，不累计。不用一次交一年的钱，正好对上「只买月付」那条规矩；</p>
+<p><strong>倍率</strong>：大部分节点是 1 倍，香港有一半节点、美国的住宅 IP 节点是 1.5 倍，美国两个三网优化节点是 2 倍。节点名字里倍数写得清清楚楚，用户中心里能看到每个节点的倍率和在线状态；</p>
+<p><strong>线路</strong>：香港、美国、日本、新加坡、德国五个地区，有针对联通、三网优化的美国线路，还有美国住宅 IP 节点，上 AI 工具、遇到挑机房 IP 的网站可以换它；每台服务器都有主连接和备用连接两种方式，一种连不上换另一种；官网写明用了后量子加密；</p>
+<p><strong>上手</strong>：不用装它家的 App，Clash、Shadowrocket、v2rayN、sing-box 都能直接导入订阅，用户中心里有各平台的教程；邮箱注册，支付宝、微信付款，付完几秒钟自动开通，注册送 1GB 试用；</p>
+<p><strong>缺点</strong>：地区只有五个，要台湾、韩国、英国这些地区的得另找；虚拟商品买了不退款，所以一定先用试用流量测；试用只有 1GB，测一晚上差不多就用完了；后量子加密具体用的什么算法、加在哪一层，官网没写，我也没法替它验证。</p>
+</div>
+</section>
+
+<section id="faq">
+<h2>常见问题 FAQ</h2>
+<details><summary>机场和 VPN 有什么区别？</summary><p>机场提供的是订阅链接，要导入 Clash、Shadowrocket、v2rayN、sing-box 这类客户端使用，价格通常更低、节点更多，但要自己动手设置；一键 VPN 装好 App 点一下就能用，省心但选择少。</p></details>
+<details><summary>机场的倍率是什么意思？</summary><p>节点名字里的 1.5x、2x 是流量倍率，在这个节点上用 1G，套餐扣 1.5G 或 2G。没写倍数的一般是 1 倍。比价格时要按常用节点的倍率算实际能用多少流量。</p></details>
+<details><summary>IPLC、IEPL 专线机场真的更好吗？</summary><p>真专线走运营商的国际专用线路，不经过公网出口，晚高峰和敏感期通常更稳，但成本高。「专线」这个词谁都能写，价格低得不合理的所谓专线机场要多留个心眼，以试用时晚高峰的实际表现为准。</p></details>
+<details><summary>怎么判断一个机场会不会跑路？</summary><p>没法百分之百判断，但这几样是危险信号：主推永久套餐或超低价年付、官网域名频繁更换、客服多日不回、节点大面积长期不通。最稳的做法是只买月付，并且永远留一个备用。</p></details>
+<details><summary>机场买了能退款吗？</summary><p>大多数机场把套餐当虚拟商品，购买后不退款。所以一定先用试用流量在晚高峰测过、确认你要用的网站都能打开，再付款，而且先买一个月。</p></details>
+</section>
+
+</main>
+
+<footer class="wrap">
+<p>本手册长期更新，机场行业变化快，有新的跑路、涨价、被墙会补上，也欢迎到 <a href="https://github.com/52fanqiang/jichang-guide">GitHub 仓库</a>的 Issue 里说说你用过的机场。</p>
+<p>更多：<a href="https://52fanqiang.github.io/">机场手册合集</a></p>
+<p><a href="https://52fanqiang.github.io/">← 回到机场手册合集</a></p>
+<p style="opacity:.8">*文中含推广链接，挑机场的方法对任何一家都适用。</p>
+</footer>
+
+</body>
+</html>
